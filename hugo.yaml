@@ -1,0 +1,18 @@
+baseURL: https://example.org/
+locale: en-us
+title: My New Hugo Project
+theme: "PaperMod"
+markup:
+  goldmark:
+    extensions:
+      passthrough:
+        delimiters:
+          block:
+            - - '\[' 
+              - '\]'
+            - - '$$'
+              - '$$'
+          inline:
+            - - '\('
+              - '\)'
+        enable: true
